@@ -1,9 +1,8 @@
-var path = require('path');
-const express = require("express");
-var cors = require("cors");
+import express from "express";
+import cors from "cors";
+import bodyparser from "body-parser";
 
 const app = express();
-const bodyparser = require("body-parser");
 
 const port = process.env.PORT || 3200;
 

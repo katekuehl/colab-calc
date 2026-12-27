@@ -1,5 +1,5 @@
 import React, { Component } from "react";
-import CalcButton from "./Button.js";
+import CalcButton from "./Button";
 import Button from "react-bootstrap/Button";
 import "./Calculator.scss";
 
@@ -42,7 +42,7 @@ class Calculator extends Component {
         <input
           id="input"
           placeholder="Type Here..."
-          onKeyPress={(e) => {
+          onKeyDown={(e) => {
             this.keyPressed(e);
           }}
           value={this.state.text}
