@@ -37,3 +37,7 @@ The client calls a hosted copy of the API. To use your local server, replace `ht
 - `src/components/`: the calculator, its buttons and the log
 - `server.js`: the API
 - `app.yaml`, `server.yaml`: Google App Engine settings for the client and the API
+
+## License
+
+[MIT](LICENSE)
