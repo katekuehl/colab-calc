@@ -15,7 +15,11 @@ class App extends Component {
 
   componentDidMount () {
     this.updateLogs()
-    setInterval(this.updateLogs, 300)
+    this.timer = setInterval(this.updateLogs, 300)
+  }
+
+  componentWillUnmount () {
+    clearInterval(this.timer)
   }
 
   updateLogs = () => {
@@ -53,7 +57,7 @@ class App extends Component {
     var text = ''
     try {
       text = calculation + ' = ' + evaluate(calculation)
-    } catch (err) {
+    } catch {
       text = calculation + ' = Can not evaluate'
     }
     this.submit(text)

@@ -15,11 +15,11 @@ A shared calculator for the browser. Everyone who has it open sees the 10 most r
 
 ## Status
 
-A small project from May 2020, no longer in development. Its dependencies are out of date.
+A small project from May 2020, no longer in development. Its packages were updated in December 2026.
 
 ## Run it locally
 
-Use Node.js 14. `node-sass` 4 doesn't support newer versions.
+Use Node.js 22 or later.
 
 ```sh
 git clone https://github.com/katekuehl/colab-calc.git
@@ -29,11 +29,13 @@ npm run server # API on http://localhost:3200
 npm run client # in a second terminal: http://localhost:3000
 ```
 
-The client calls a hosted copy of the API. To use your local server, replace `https://colab-calc.uc.r.appspot.com` with `http://localhost:3200` in both places in `src/App.js`.
+The client calls a hosted copy of the API. To use your local server, replace `https://colab-calc.uc.r.appspot.com` with `http://localhost:3200` in both places in `src/App.jsx`.
+
+Check your changes with `npm run lint` and `npm test`. `npm run build` puts the finished site in `build/`.
 
 ## Code
 
-- `src/App.js`: evaluates expressions and talks to the API
+- `src/App.jsx`: evaluates expressions and talks to the API
 - `src/components/`: the calculator, its buttons and the log
 - `server.js`: the API
 - `app.yaml`, `server.yaml`: Google App Engine settings for the client and the API
