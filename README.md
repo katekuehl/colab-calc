@@ -39,3 +39,7 @@ Check your changes with `npm run lint` and `npm test`. `npm run build` puts the 
 - `src/components/`: the calculator, its buttons and the log
 - `server.js`: the API
 - `app.yaml`, `server.yaml`: Google App Engine settings for the client and the API
+
+## License
+
+[MIT](LICENSE)
