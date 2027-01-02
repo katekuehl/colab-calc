@@ -43,6 +43,9 @@
   "overrides": {
     "eslint-plugin-react": {
       "eslint": "$eslint"
+    },
+    "vite": {
+      "sass": "$sass"
     }
   }
 }
