@@ -54,7 +54,7 @@ class App extends Component {
   }
 
   onEnter = (calculation) => {
-    var text = ''
+    let text
     try {
       text = calculation + ' = ' + evaluate(calculation)
     } catch {
