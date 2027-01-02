@@ -1,11 +1,12 @@
-@import "bootstrap/scss/bootstrap";
+// Bootstrap's CSS (and its --bs-* colour variables) is loaded once in App.jsx.
+// Bootstrap 5's SCSS source does not compile with Sass 2, so use the CSS variables here.
 @import url('https://fonts.googleapis.com/css2?family=Jost&display=swap');
 
 #log {
     padding: 25px;
     margin: 25px;
     width: 350px;
-    box-shadow: $yellow 0px 7px 0px 0px, $yellow 0px -7px 0px 0px;
+    box-shadow: var(--bs-yellow) 0px 7px 0px 0px, var(--bs-yellow) 0px -7px 0px 0px;
     border-radius: 10px;
 }
 
@@ -41,7 +42,7 @@ ol li::before {
   width: var(--size);
   height: var(--size);
   top: -5px;
-  background: $white;
+  background: var(--bs-white);
   border-radius: 50%;
   text-align: center;
 }
